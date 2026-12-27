@@ -1,4 +1,4 @@
-# HR Policy Assistant (simple RAG demo)
+# HR Policy Assistant - (Simple)
 
 ## Purpose
 A chatbot that answers employees' questions about company HR policies (leave, attendance, pay, benefits, travel and rules). It uses RAG (Retrieval-Augmented Generation): it searches your documents first, then an LLM writes the answer from the text it found. If the documents don't cover a question, it is instructed to say "I don't know, please contact HR."
