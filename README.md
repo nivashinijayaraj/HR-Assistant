@@ -1,6 +1,5 @@
-# HR Policy Assistant - simple RAG demo
-
-| File | What it does |
+# HR Policy Assistant -
+| File | Work |
 |---|---|
 | `rag.py` | The whole RAG pipeline in 7 labelled steps (load, chunk, embed, store, retrieve, prompt, generate) |
 | `app.py` | Gradio web page: chat, retrieved chunks, document upload |
