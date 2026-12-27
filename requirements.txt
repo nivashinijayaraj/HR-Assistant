@@ -1,0 +1,7 @@
+sentence-transformers
+transformers
+torch
+chromadb
+gradio>=4.44,<6
+pypdf
+openai

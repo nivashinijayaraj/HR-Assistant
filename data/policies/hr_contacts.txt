@@ -1,0 +1,11 @@
+HR Contacts (sample document for demo, fictional details)
+
+The HR team email is hr@northwindstaffing.example. Employees can email HR for leave queries, payroll questions, letters, and policy clarifications.
+
+The HR helpdesk phone number is 0427-1234567. The helpdesk is available from 9:30 AM to 6:30 PM, Monday to Friday.
+
+HR team members: Priya Sharma is the HR Business Partner. Karthik Raj is the HR Executive for onboarding and exit. Meena Lakshmi is the Payroll Executive.
+
+For salary slips and payroll issues, contact the Payroll Executive at payroll@northwindstaffing.example.
+
+For POSH complaints, contact the Internal Committee at ic@northwindstaffing.example.

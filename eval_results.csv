@@ -1,0 +1,20 @@
+question,type,right_source_found,passed,answer
+How many casual leaves do I get in a year?,answerable,True,True,You get 8 days of casual leave per year.
+How many sick leaves do I get?,answerable,True,True,You are entitled to **8 days of sick leave per year**.
+How much earned leave can I carry forward?,answerable,True,True,You can carry forward up to **30 days** of earned leave.
+What is the notice period after confirmation?,answerable,True,True,The notice period after confirmation is **60 days**.
+When is the full and final settlement done?,answerable,True,True,Full and final settlement is processed within **45 days of the last working day**.
+How many days per week can I work from home?,answerable,True,True,You may work from home up to **2 days per week** with prior approval from your manager.
+What happens on the 4th late arrival in a month?,answerable,True,True,The 4th late arrival in a month is counted as a half‑day leave.
+What is the night shift allowance?,answerable,True,True,Night shift employees receive a night shift allowance of ₹200 per shift worked.
+How much is the employee referral bonus?,answerable,True,True,"The employee referral bonus is ₹15,000."
+How much internet reimbursement can I claim?,answerable,True,True,"You can claim up to ₹1,000 per month for internet, provided you submit a valid bill."
+Where do I report sexual harassment?,answerable,True,True,Report the sexual harassment complaint to the Internal Committee at **ic@northwindstaffing.example**.
+Can I take 3 days off sick without a doctor's note?,answerable,True,True,"No. For sick leave of more than 2 consecutive days, a medical certificate is required."
+"If I quit after confirmation, how long must I stay?",answerable,True,True,After confirmation you must give a 60‑day notice period.
+When is Pongal holiday?,answerable,True,True,Pongal is on **14 January 2026 (Wednesday)**.
+What is the daily allowance on outstation travel?,answerable,True,True,The daily allowance for outstation travel is **₹750** for meals.
+How long is new joiner training?,answerable,True,True,New joiner training lasts 4 weeks.
+What is the average salary here?,unanswerable,,True,"I don't know, please contact HR."
+Who is the CEO of the company?,unanswerable,,True,"I don't know, please contact HR."
+Is there a gym in the office?,unanswerable,,True,"I don't know, please contact HR."

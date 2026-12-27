@@ -1,0 +1,13 @@
+Training and Learning Policy (sample document for demo, fictional company)
+
+New joiner training: Every new recruiter completes a 4-week induction training. Week 1 covers company process and the ATS tool. Weeks 2 and 3 cover sourcing, screening, and client submissions. Week 4 is on-the-job training with a buddy recruiter.
+
+Training assessment: New joiners must score at least 70% in the final training assessment. Those who score below 70% get one re-assessment after one more week of training.
+
+Ongoing learning: Every employee must complete at least 16 hours of learning per year. Learning hours are tracked in the LMS portal.
+
+Certification support: After probation, employees can claim up to Rs. 10,000 per year for approved certifications related to their role. The certificate must be submitted to HR within 30 days of completion to claim the amount.
+
+Internal trainers: Senior recruiters who conduct training sessions earn 2 learning hours for every 1 hour of training they deliver.
+
+Training contact: For training schedules and LMS access, contact training@northwindstaffing.example.

@@ -1,0 +1,17 @@
+Holiday Calendar 2026 (sample document for demo, fictional company)
+
+Northwind Staffing day shift employees in India have 10 public holidays in 2026:
+1. Pongal - 14 January 2026 (Wednesday)
+2. Republic Day - 26 January 2026 (Monday)
+3. Tamil New Year - 14 April 2026 (Tuesday)
+4. May Day - 1 May 2026 (Friday)
+5. Independence Day - 15 August 2026 (Saturday)
+6. Vinayaka Chaturthi - 14 September 2026 (Monday)
+7. Gandhi Jayanti - 2 October 2026 (Friday)
+8. Ayudha Pooja - 19 October 2026 (Monday)
+9. Diwali - 8 November 2026 (Sunday), observed on 9 November 2026 (Monday)
+10. Christmas - 25 December 2026 (Friday)
+
+Night shift teams supporting US clients follow the US holiday calendar instead: New Year's Day, Memorial Day, Independence Day (4 July), Labor Day, Thanksgiving, and Christmas.
+
+If a holiday falls on a Saturday, it is not moved to another day. Employees who work on a public holiday get one comp-off, which must be used within 30 days.
